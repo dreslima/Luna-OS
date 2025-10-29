@@ -1,0 +1,36 @@
+{
+  "name": "luna-os",
+  "version": "1.0.0",
+  "description": "🌙 LUNA OS – Sistema operacional inteligente para automação de vendas, marketing e conteúdo",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "neo4j:setup": "node scripts/setup-neo4j.js",
+    "context:analyze": "curl -X POST http://localhost:3000/tasks -H 'Content-Type: application/json' -d '{\"type\":\"CONTEXT_ANALYSIS\",\"description\":\"Generate context analysis\"}'"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "crm",
+    "marketing",
+    "sales",
+    "neo4j"
+  ],
+  "author": "André Lima (Empie)",
+  "license": "MIT",
+  "dependencies": {
+    "@alanse/mcp-neo4j-server": "^0.2.0",
+    "axios": "^1.6.0",
+    "chokidar": "^3.5.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "neo4j-driver": "^5.15.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  }
+}
